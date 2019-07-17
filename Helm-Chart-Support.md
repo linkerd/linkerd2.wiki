@@ -8,7 +8,7 @@ Helm charts can't rely on go code besides the functions provided by the go templ
 - We should provide a comprehensive `values.yaml` file that would contain the most common settings, but heavily annotated to instruct users about alternate settings for advanced scenarios.                                                              
 - Helm's crypto functions only allow us to use RSA certs/keys. We can move the cert/keys from the webhook configs (`proxy-injector` and `sp-validator`) to use RSA. As for the trust root for identity, we decided the user should provide their own in `values.yaml`. The docs should have instructions on how to generate that cert/key.
    
-These compromises entail a less straightforward experience as what `linkerd install` provides, so the Helm installation alternative should be considered an "advanced" feature.                                                             
+These compromises entail a less straightforward experience than what `linkerd install` provides, so the Helm installation alternative should be considered an "advanced" feature.                                                             
                                                                                                                                                                                                                                              
 New alternative install workflow through Helm
 -----------------------------------------------
