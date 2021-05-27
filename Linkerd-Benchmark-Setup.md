@@ -24,8 +24,8 @@ find it [here](https://releases.hashicorp.com/terraform/0.13.6/).
 
 ## Orchestrator Configuration
 
-The benchmark runs on servers provisioned by (Equinix
-Metal)(https://metal.equinix.com/), and also uses S3, DynamoDB and Route 53 to
+The benchmark runs on servers provisioned by [Equinix
+Metal](https://metal.equinix.com/), and also uses S3, DynamoDB and Route 53 to
 store state and identify the cluster. Those accounts info needs to be entered
 into `configs/lokocfg.vars`, while their tokens/credentials have to be provided
 as environment variables, as described in the README.
